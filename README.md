@@ -1,8 +1,8 @@
-# Olá! 👋 Sou Leonardo Pinheiro — Desenvolvedor Front‑End
+# Olá! 👋 Sou Leonardo Pinheiro — Desenvolvedor Full-Stack
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Leonardo%20Pinheiro-blue?logo=linkedin)](https://www.linkedin.com/in/leonardo-pinheiro-13ba26281/) [![Email](https://img.shields.io/badge/Email-leonardopinheirosilva16%40gmail.com-red?logo=gmail)](mailto:leonardopinheirosilva16@gmail.com)
 
-Sou desenvolvedor Front‑End apaixonado por construir interfaces rápidas, acessíveis e com ótima experiência de usuário. Tenho foco em aplicações modernas com React e Next.js, e gosto de integrar front‑end com back‑ends robustos em Node.js e bancos Postgres.
+Sou apaixonado por construir interfaces rápidas, acessíveis e com ótima experiência de usuário. Tenho foco em aplicações modernas com React e Next.js, e gosto de integrar front‑end com back‑ends robustos em Node.js e bancos Postgres.
 
 ## 🛠 Tech stack
 
